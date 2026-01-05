@@ -1,0 +1,16 @@
+BEGIN PROGRAM
+
+FOR i = 1 to 3
+    DISPLAY "Enter first string:"
+    READ string1
+
+    DISPLAY "Enter second string:"
+    READ string2
+
+    result = string1 + string2
+
+    DISPLAY "Concatenated result:"
+    DISPLAY result
+END FOR
+
+END PROGRAM
